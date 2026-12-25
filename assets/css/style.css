@@ -992,6 +992,10 @@ html[lang="zh-hans"] .lang {
   margin-top: 32px;
 }
 
+.contact-qr-row--three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .contact-qr-item {
   display: flex;
   flex-direction: column;
@@ -1045,7 +1049,8 @@ html[lang="zh-hans"] .lang {
 .qr-image {
   width: 160px;
   height: 160px;
-  object-fit: cover;
+  object-fit: contain;
+  border: 1px solid var(--line);
   border-radius: 8px;
   margin-top: 10px;
   display: block;
