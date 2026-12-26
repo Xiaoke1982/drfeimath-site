@@ -1189,3 +1189,29 @@ html[lang="zh-hans"] .footer-heading {
     margin-bottom: 24px;
   }
 }
+
+/* ================= CHINESE TYPOGRAPHY ================= */
+/* Body text: LXGW WenKai (loaded in _layouts/default.html, Chinese pages only) */
+html[lang="zh-hans"] body,
+html[lang="zh-hans"] .site-footer,
+html[lang="zh-hans"] .quote-original-zh,
+html[lang="zh-hans"] .qa-list li,
+html[lang="zh-hans"] .framed-image figcaption,
+html[lang="zh-hans"] .form-group label,
+html[lang="zh-hans"] .form-group input,
+html[lang="zh-hans"] .form-group textarea {
+  font-family: "LXGW WenKai Screen", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html[lang="zh-hans"] .course-list li {
+  font-family: "Yatra One", "LXGW WenKai Screen", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* Headings: Chinese in the nav font, English in the English-site heading font */
+html[lang="zh-hans"] .section-title,
+html[lang="zh-hans"] .about-h1,
+html[lang="zh-hans"] .about-h2 {
+  font-family: "Walter Turncoat", "ZCOOL KuaiLe", cursive;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
