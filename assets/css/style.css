@@ -1217,31 +1217,47 @@ html[lang="zh-hans"] .about-h2 {
 }
 
 /* ================= BRAND TAGLINE ================= */
-.brand { position: relative; }
-
-.brand-since {
-  position: absolute;
-  top: 100%;
-  right: 2px;
-  margin-top: 3px;
-  font-family: "Indie Flower", cursive;
-  font-size: 14px;
-  line-height: 1;
-  letter-spacing: 1px;
-  color: #bdbdbd;
+/* Small "Since 2020" to the right of the site name */
+.brand {
+  position: relative;
+  align-items: baseline;
   white-space: nowrap;
 }
 
-@media (min-width: 641px) {
-  .site-header {
-    box-sizing: border-box;
-    padding-bottom: 12px;
+.brand-since {
+  font-family: "Walter Turncoat", cursive;
+  font-size: 16px;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  color: #e8e8e8;
+}
+
+/* Tablets and narrow windows: smaller header text so everything fits on one line */
+@media (min-width: 641px) and (max-width: 1040px) {
+  .brand { font-size: 28px; }
+  html[lang="zh-hans"] .brand { font-size: 34px; }
+
+  .desktop-links {
+    margin-left: 8px;
+    gap: 12px;
+  }
+
+  .desktop-links a,
+  html[lang="zh-hans"] .desktop-links a { font-size: 16px; }
+}
+
+/* No room beside the name: put the tagline under it, right-aligned */
+@media (max-width: 780px) {
+  .brand-since {
+    position: absolute;
+    top: 100%;
+    right: 2px;
+    margin-top: 2px;
+    font-size: 15px;
   }
 }
 
 @media (max-width: 640px) {
-  .nav-row { padding-bottom: 16px; }
-
-  /* shrink to the name's width so the tagline lines up with it */
+  .nav-row { padding-bottom: 18px; }
   .brand { justify-self: start; }
 }
