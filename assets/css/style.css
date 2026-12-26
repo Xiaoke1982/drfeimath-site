@@ -1215,3 +1215,33 @@ html[lang="zh-hans"] .about-h2 {
   font-weight: 400;
   letter-spacing: 1px;
 }
+
+/* ================= BRAND TAGLINE ================= */
+.brand { position: relative; }
+
+.brand-since {
+  position: absolute;
+  top: 100%;
+  right: 2px;
+  margin-top: 3px;
+  font-family: "Indie Flower", cursive;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: #bdbdbd;
+  white-space: nowrap;
+}
+
+@media (min-width: 641px) {
+  .site-header {
+    box-sizing: border-box;
+    padding-bottom: 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-row { padding-bottom: 16px; }
+
+  /* shrink to the name's width so the tagline lines up with it */
+  .brand { justify-self: start; }
+}
