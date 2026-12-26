@@ -773,6 +773,22 @@ html[lang="zh-hans"] .lang {
   color: #000000;
 }
 
+/* Chinese home hero: same font as the nav, softer button corners */
+html[lang="zh-hans"] .home-hero .hero-line,
+html[lang="zh-hans"] .home-hero .cta-btn{
+  font-family: "ZCOOL KuaiLe", cursive;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+html[lang="zh-hans"] .home-hero .hero-line{
+  line-height: 1.5;
+}
+
+html[lang="zh-hans"] .home-hero .cta-btn{
+  border-radius: 12px;
+}
+
 .hero-mobile{
   display: none;
 }
